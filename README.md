@@ -44,7 +44,7 @@ and interfaces that non-technical users can actually operate.
 
 | Project | Stack | Highlights |
 |---|---|---|
-| **[Smart Agri Greenhouse](https://github.com/montassarchraigui99-ops)** | ESP32 · MQTT · Node.js · Express · SQLite · Capacitor | Real-time supervision and remote control for hydroponic greenhouses: sensor acquisition (temperature, humidity, pH, EC, light), multi-greenhouse dashboards, push/email alerts, contextual AI assistant, French/Arabic RTL interface. Candidate for SNEE. |
+| **Smart Agri Greenhouse** <br/><sub>private repo</sub> | ESP32 · MQTT · Node.js · Express · SQLite · Capacitor | Real-time supervision and remote control for hydroponic greenhouses: sensor acquisition (temperature, humidity, pH, EC, light), multi-greenhouse dashboards, push/email alerts, contextual AI assistant, French/Arabic RTL interface. Candidate for SNEE. |
 | **[ServiceHub](https://github.com/montassarchraigui99-ops/ServiceHub)** | Laravel · PHP · Tailwind CSS · SQLite · Pest | Local services marketplace: moderated catalog, multi-supplier quote requests, messaging, reviews, favorites, complaints and admin sanctions. Role-based policies, GDPR data export/deletion, French UI with Tunisian dinar pricing. |
 | **[MeteoScore](https://github.com/montassarchraigui99-ops/MeteoScore)** | Java · Android · Open-Meteo API | Android planner that scores the next 7 days of weather and air quality for running, hiking and picnics. Favorites, local outing history, Material Design, 100% French UI. |
 
